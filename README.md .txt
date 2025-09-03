@@ -23,3 +23,34 @@ This project demonstrates a secure and scalable lab environment using Docker con
 ## Setup Instructions
 
 1. Clone this repository:
+ \`\`\`bash
+   git clone https://github.com/bozashiva-art/aws-docker-secure-lab.git
+   cd aws-docker-secure-lab
+   \`\`\`
+
+2. Launch AWS EC2 instance and configure security groups using:
+   \`\`\`bash
+   ./scripts/aws-ec2-setup.sh
+   \`\`\`
+
+3. Install cybersecurity tools inside the instance:
+   \`\`\`bash
+   ./scripts/install-tools.sh
+   \`\`\`
+
+4. Configure IAM users and AWS CLI:
+   \`\`\`bash
+   ./scripts/iam-user-config.sh
+   \`\`\`
+
+5. Deploy Docker containers including Wireshark and others:
+   \`\`\`bash
+   ./scripts/container-deploy.sh
+   \`\`\`
+
+## Usage
+
+- Use Docker Compose for managing multi-container setups:
+  \`\`\`bash
+  docker-compose up -d
+  \`\`\`
